@@ -1,0 +1,16 @@
+{
+  "source": "https://youtu.be/6-8E4Nirh9s",
+  "dancer_slice": 80.574,
+  "backgrounds": [
+    "original",
+    "rays:ffd23f:ff8a00",
+    "rays:d9f6ff:2fa8ff",
+    "stripes:ff5fb8:ffb6e1",
+    "dots:ffb000:140800"
+  ],
+  "beats": 20,
+  "bpm": 163.64,
+  "size": "534x300",
+  "duration": 7.333,
+  "bytes": 2016390
+}
