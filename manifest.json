@@ -3,7 +3,7 @@
       "name": "Caramelldansen Jam Synced",
       "description": "Caramelldansen dancer that jams in sync with the beat of your music.",
       "preview": "marketplace/preview.gif",
-      "main": "marketplace/cat-jam.js",
+      "main": "marketplace/caramelldansen-jam.js",
       "readme": "README.md"
     }
 ]
